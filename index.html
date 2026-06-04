@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tip Calculator App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <section class="calculator">
+
+      <!-- LEFT SIDE -->
+      <div class="inputs">
+
+        <label>Bill</label>
+        <input type="number" id="bill" placeholder="0" />
+
+        <p>Select Tip %</p>
+        <div class="tips">
+          <button class="tip" data-value="5">5%</button>
+          <button class="tip" data-value="10">10%</button>
+          <button class="tip" data-value="15">15%</button>
+          <button class="tip" data-value="25">25%</button>
+          <button class="tip" data-value="50">50%</button>
+          <input type="number" id="customTip" placeholder="Custom" />
+        </div>
+
+        <label>Number of People</label>
+        <input type="number" id="people" placeholder="0" />
+        <small id="error" class="error"></small>
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="results">
+
+        <div class="output">
+          <p>Tip Amount <span>/ person</span></p>
+          <h2>$<span id="tipAmount">0.00</span></h2>
+        </div>
+
+        <div class="output">
+          <p>Total <span>/ person</span></p>
+          <h2>$<span id="totalAmount">0.00</span></h2>
+        </div>
+
+        <button id="reset">RESET</button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
